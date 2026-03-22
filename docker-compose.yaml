@@ -15,6 +15,9 @@ services:
       CMD_DOMAIN: localhost
       CMD_URL_ADDPORT: 'true'
       CMD_PROTOCOL_USESSL: 'false'
+      CMD_ALLOW_ANONYMOUS: 'false'
+      CMD_EMAIL: 'true'
+      CMD_ALLOW_EMAIL_REGISTER: 'true'
     ports:
       - "3000:3000"
     volumes:
